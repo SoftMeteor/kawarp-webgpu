@@ -1,12 +1,6 @@
 # @kawarp/core
 
-Fluid animated background renderer using WebGL, Kawase blur, and domain warping. Creates effects similar to Apple Music's album art visualization. Zero dependencies.
-
-## Installation
-
-```bash
-npm install @kawarp/core
-```
+Fluid animated background renderer using WebGPU, Kawase blur, and domain warping. Creates effects similar to Apple Music's album art visualization. Zero dependencies.
 
 ## Usage
 
