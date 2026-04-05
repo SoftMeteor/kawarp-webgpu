@@ -1,12 +1,12 @@
-<img width="1920" height="1280" alt="kawarpbanner" src="https://github.com/user-attachments/assets/7420ee3d-ed6a-4e33-b1b4-8c5a46053215" />
+### Repository Notice
+
+This repository is forked from [better-lyrics/kawarp](https://github.com/better-lyrics/kawarp) and detached to make private.
 
 # Kawarp
 
 [![License](https://img.shields.io/github/license/better-lyrics/kawarp?style=flat&colorA=18181B&colorB=28CF8D)](./LICENSE)
 
 Fluid animated background renderer using WebGPU, Kawase blur, and domain warping. Creates effects similar to Apple Music's album art visualization. Zero dependencies.
-
-Forked from [better-lyrics/kawarp](https://github.com/better-lyrics/kawarp). Detached to make this repository private.
 
 ## Quick Start
 
