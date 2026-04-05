@@ -6,6 +6,8 @@
 
 Fluid animated background renderer using WebGPU, Kawase blur, and domain warping. Creates effects similar to Apple Music's album art visualization. Zero dependencies.
 
+Forked from [better-lyrics/kawarp](https://github.com/better-lyrics/kawarp). Detached to make this repository private.
+
 ## Quick Start
 
 ### Vanilla JavaScript
